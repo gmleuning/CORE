@@ -1,0 +1,9 @@
+{
+  "id": "core",
+  "name": "CORE",
+  "version": "0.2.0",
+  "minAppVersion": "1.5.0",
+  "description": "The writing desk: pieces and their desks, the Massline, the calendar, desk scripts, alongside library-reader.",
+  "author": "Grant Leuning",
+  "isDesktopOnly": true
+}

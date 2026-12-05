@@ -1,0 +1,2 @@
+# CORE
+Obsidian Noteapp
