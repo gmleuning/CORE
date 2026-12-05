@@ -1,2 +1,2 @@
 # CORE
-Obsidian Noteapp
+Obsidian Plugin
