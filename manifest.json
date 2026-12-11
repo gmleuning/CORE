@@ -3,7 +3,8 @@
   "name": "CORE",
   "version": "0.2.0",
   "minAppVersion": "1.5.0",
-  "description": "The writing desk: pieces and their desks, the Massline, the calendar, desk scripts, alongside library-reader.",
+  "description": "Run a writing desk: pieces and their desks, the Massline, a deadline calendar and desk scripts, with optional library-reader integration.",
   "author": "Grant Leuning",
+  "authorUrl": "https://github.com/gmleuning",
   "isDesktopOnly": true
 }

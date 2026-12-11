@@ -2932,7 +2932,7 @@ module.exports = class Core extends Plugin {
     return leaves.map(l => l.view).filter(v => v instanceof PiecePanel);
   }
   // ---- backup (the engine is above the plugin class, under "backup")
-  backupManifestPath() { return require('path').join(this.app.vault.adapter.getBasePath(), this.app.vault.configDir, 'plugins', 'core', 'backup-manifest.json'); }
+  backupManifestPath() { return require('path').join(this.app.vault.adapter.getBasePath(), this.manifest.dir || normalizePath(`${this.app.vault.configDir}/plugins/${this.manifest.id}`), 'backup-manifest.json'); }
   /** Obsidian saw a rename or move: keep it for the next backup and write it in the running backup log. */
   noteBackupRename(f, old) {
     const j = this.settings.backupJournal || (this.settings.backupJournal = []);
@@ -4460,7 +4460,7 @@ module.exports = class Core extends Plugin {
         if (w) { w.show(); w.focus(); }
         this.capture();
       });
-      if (ok) { this.globalKey = remote.globalShortcut; this.globalKeyName = key; console.log('CORE: global capture on Ctrl+Alt+N'); }
+      if (ok) { this.globalKey = remote.globalShortcut; this.globalKeyName = key; this.log('global capture on Ctrl+Alt+N'); }
     } catch (_) {}
   }
   sortInbox() {
